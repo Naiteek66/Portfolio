@@ -126,17 +126,17 @@ export function ExperienceSection() {
                   </div>
 
                   {/* Highlights - Bullet points */}
-                  <ul className={`space-y-2 mb-4 ${index % 2 === 0 ? "lg:text-right" : ""}`}>
+                  <ul className={`space-y-2.5 md:space-y-3 mb-4 ${index % 2 === 0 ? "lg:text-right" : ""}`}>
                     {exp.highlights.map((highlight, hIndex) => (
                       <motion.li
                         key={hIndex}
                         initial={{ opacity: 0, x: index % 2 === 0 ? 20 : -20 }}
                         animate={isInView ? { opacity: 1, x: 0 } : {}}
                         transition={{ duration: 0.4, delay: index * 0.2 + hIndex * 0.1 }}
-                        className={`text-muted-foreground text-xs lg:text-sm leading-relaxed font-sans flex gap-2 ${index % 2 === 0 ? "lg:flex-row-reverse" : ""}`}
+                        className={`text-muted-foreground text-xs md:text-sm leading-relaxed md:leading-relaxed font-sans flex gap-2 md:gap-3 ${index % 2 === 0 ? "lg:flex-row-reverse" : ""}`}
                       >
-                        <span className="text-gold mt-0.5 shrink-0">•</span>
-                        <span>{highlight}</span>
+                        <span className="text-gold mt-1 md:mt-0.5 shrink-0 flex-none">•</span>
+                        <span className="flex-1">{highlight}</span>
                       </motion.li>
                     ))}
                   </ul>
