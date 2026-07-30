@@ -41,11 +41,9 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-4xl md:text-5xl font-serif font-bold mt-4 mb-8"
             >
-              Turning Data into
+              <span className="text-gold">Turning Data into Decisions:</span>
               <br />
-              <span className="text-gold">Decisions — Analyst & Strategist</span>
-              <br />
-              <span className="text-gold">Open to Opportunities in UAE</span>
+              AI Business Consultant & Strategist
             </motion.h2>
             
             <motion.p
@@ -54,7 +52,7 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-muted-foreground text-sm md:text-base leading-relaxed mb-6 font-sans"
             >
-              I&apos;m a Business & Data Analyst with hands-on experience across SaaS, gaming, and financial markets — turning messy datasets into decisions that move revenue. From running agile product cycles and building Power BI dashboards to executing live trading strategies and closing clients as a Business Development Representative, I bring both the analytical depth and the commercial instinct that modern businesses need. Currently pursuing my MBA in AI & Business Analytics at Middlesex University, Dubai — and actively looking for roles in Business Analysis, Data Analytics, Market Research, and Business Development.
+              I help businesses by using AI to see their data differently and act on it faster. My core work sits at the intersection of business consulting and applied AI: using different sets of AI tools alongside market research and data analysis to evaluate existing strategies, surface where they&apos;re underperforming, and shape new approaches that move the numbers that matter.
             </motion.p>
             
             <motion.p
@@ -63,8 +61,7 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-muted-foreground text-sm md:text-base leading-relaxed font-sans"
             >
-              My expertise spans across data analysis, business intelligence, product management, 
-              and financial markets—enabling me to deliver insights that drive measurable business outcomes.
+              In practice, that&apos;s meant building AI-driven analytical reports for eCommerce clients that go beyond dashboards into actual recommendations, where a pricing strategy needs rethinking, where a customer segment is being underserved, where a process can be automated. I combine that with hands-on Power BI and SQL work to make sure the analysis holds up on both the strategic and technical sides.
             </motion.p>
 
             {/* Location & Status badges */}

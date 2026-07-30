@@ -76,7 +76,7 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.2 }}
               className="text-gold font-medium tracking-[0.3em] uppercase text-sm mb-4"
             >
-              Business Analyst & Data Professional
+              AI Business Consultant & Data Professional
             </motion.p>
 
             <motion.h1
@@ -96,7 +96,7 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="text-muted-foreground text-base md:text-xl max-w-xl mb-8 leading-relaxed font-sans mx-auto lg:mx-0"
             >
-              Where data meets strategy — SQL, Python & Power BI turning numbers into business growth.
+              Where AI meets strategy — using SQL, Power BI, and Market Research to bring so-called unrealistic ideas to life that move revenue.
             </motion.p>
 
             {/* Contact links */}
