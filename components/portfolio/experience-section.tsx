@@ -20,7 +20,7 @@ export function ExperienceSection() {
         "Run root-cause analysis on store-level issues that drive daily performance gaps, and lead corrective actions with store teams to stay within the 2% daily threshold without breaching SLAs.",
         "Enforce inbound and outbound SOP compliance across all four stores to keep inventory accurate and prevent stockouts, cancellations, and dispatch delays.",
       ],
-      tags: ["Quick Commerce", "Last-Mile Delivery", "SLA Management", "Inventory Management", "Team Leadership"],
+      tags: ["Quick Commerce", "SLA Management", "Inventory Management", "Team Leadership"],
     },
     {
       title: "AI Business Consultant",

@@ -64,7 +64,6 @@ export function SkillsSection() {
       icon: TrendingUp,
       skills: [
         "Quick Commerce Operations",
-        "Last-Mile Delivery",
         "SLA Management",
         "Inbound & Outbound Operations",
         "Inventory Management",

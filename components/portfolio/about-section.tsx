@@ -73,7 +73,7 @@ export function AboutSection() {
             >
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <MapPin className="w-4 h-4 text-gold shrink-0" />
-                <span className="font-sans">Marina, Dubai</span>
+                <span className="font-sans">Abu Dhabi</span>
               </div>
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <FileText className="w-4 h-4 text-gold shrink-0" />
@@ -81,7 +81,7 @@ export function AboutSection() {
               </div>
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <Zap className="w-4 h-4 text-gold shrink-0" />
-                <span className="font-sans">Student Visa - NOC Available</span>
+                <span className="font-sans">Company Visa</span>
               </div>
             </motion.div>
           </motion.div>
