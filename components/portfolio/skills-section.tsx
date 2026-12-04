@@ -60,6 +60,22 @@ export function SkillsSection() {
       ],
     },
     {
+      title: "Operations",
+      icon: TrendingUp,
+      skills: [
+        "Quick Commerce Operations",
+        "Last-Mile Delivery",
+        "SLA Management",
+        "Inbound & Outbound Operations",
+        "Inventory Management",
+        "Manpower & Shift Planning",
+        "Multi-Store Management",
+        "Root-Cause Analysis",
+        "KPI Tracking",
+        "Team Leadership",
+      ],
+    },
+    {
       title: "Soft Skills",
       icon: Users,
       skills: [
@@ -88,7 +104,7 @@ export function SkillsSection() {
   ]
 
   return (
-    <section ref={ref} id="skills" className="py-32 bg-secondary/30 relative">
+    <section ref={ref} id="skills" className="py-16 md:py-32 bg-secondary/30 relative">
       {/* Background pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-20 left-20 w-40 h-40 border border-gold rotate-45" />
@@ -110,14 +126,14 @@ export function SkillsSection() {
         </motion.div>
 
         {/* Skills grid */}
-        <div className="grid md:grid-cols-2 gap-8 mb-20">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-8 mb-12 md:mb-20">
           {skillCategories.map((category, categoryIndex) => (
             <motion.div
               key={category.title}
               initial={{ opacity: 0, y: 50 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: categoryIndex * 0.15 }}
-              className="group p-8 bg-card border border-border hover:border-gold/30 transition-all duration-500"
+              className="group p-5 md:p-8 bg-card border border-border hover:border-gold/30 transition-all duration-500"
             >
               <div className="flex items-center gap-4 mb-6">
                 <div className="p-3 bg-gold/10 text-gold group-hover:bg-gold group-hover:text-primary-foreground transition-all duration-300">
