@@ -41,9 +41,9 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.3 }}
               className="text-4xl md:text-5xl font-serif font-bold mt-4 mb-8"
             >
-              <span className="text-gold">Turning Data into Decisions:</span>
+              <span className="text-gold">From Consulting to</span>
               <br />
-              AI Business Consultant & Strategist
+              the Operations
             </motion.h2>
             
             <motion.p
@@ -52,7 +52,7 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-muted-foreground text-sm md:text-base leading-relaxed mb-6 font-sans"
             >
-              I help businesses by using AI to see their data differently and act on it faster. My core work sits at the intersection of business consulting and applied AI: using different sets of AI tools alongside market research and data analysis to evaluate existing strategies, surface where they&apos;re underperforming, and shape new approaches that move the numbers that matter.
+              I&apos;m an Assistant Manager at Jeebly, where I lead 4 quick commerce stores in Abu Dhabi, each handling 500 to 2,000 orders a day. My day is about people, stock, and speed: deploying associates where the order volume is, resolving callouts before they hit delivery SLAs, and keeping inbound and outbound processes tight.
             </motion.p>
             
             <motion.p
@@ -61,7 +61,7 @@ export function AboutSection() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-muted-foreground text-sm md:text-base leading-relaxed font-sans"
             >
-              In practice, that&apos;s meant building AI-driven analytical reports for eCommerce clients that go beyond dashboards into actual recommendations, where a pricing strategy needs rethinking, where a customer segment is being underserved, where a process can be automated. I combine that with hands-on Power BI and SQL work to make sure the analysis holds up on both the strategic and technical sides.
+              Before this, I worked as an AI Business Consultant with eCommerce clients, and as a Business Analyst in product and analytics roles. That background is why I don&apos;t just react to problems in the store. I dig into the data, find the root cause, and fix it with the store team.
             </motion.p>
 
             {/* Location & Status badges */}
@@ -73,7 +73,7 @@ export function AboutSection() {
             >
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <MapPin className="w-4 h-4 text-gold shrink-0" />
-                <span className="font-sans">Marina, Dubai</span>
+                <span className="font-sans">Abu Dhabi</span>
               </div>
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <FileText className="w-4 h-4 text-gold shrink-0" />
@@ -81,7 +81,7 @@ export function AboutSection() {
               </div>
               <div className="flex items-center gap-2 px-3 py-2 bg-secondary text-secondary-foreground text-xs md:text-sm">
                 <Zap className="w-4 h-4 text-gold shrink-0" />
-                <span className="font-sans">Student Visa - NOC Available</span>
+                <span className="font-sans">Company Visa</span>
               </div>
             </motion.div>
           </motion.div>

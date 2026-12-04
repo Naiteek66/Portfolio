@@ -29,7 +29,7 @@ export function ContactSection() {
     {
       icon: MapPin,
       label: "Location",
-      value: "Marina, Dubai",
+      value: "Abu Dhabi",
       href: "#",
     },
   ]

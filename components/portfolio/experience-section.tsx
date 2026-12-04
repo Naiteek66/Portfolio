@@ -9,10 +9,24 @@ export function ExperienceSection() {
 
   const experiences = [
     {
+      title: "Assistant Manager - Quick Commerce",
+      company: "Jeebly",
+      location: "Abu Dhabi, UAE",
+      period: "September 2026 - Present",
+      icon: ShoppingCart,
+      highlights: [
+        "Lead a cluster of 4 Abu Dhabi quick commerce stores, each fulfilling 500-2,000 orders per day, managing store teams and owning daily fulfillment performance across inbound, outbound, and inventory accuracy.",
+        "Plan and deploy associate manpower across stores based on order volume, including peak-season surges, and resolve OTR and UTR callouts in real time to protect delivery SLAs.",
+        "Run root-cause analysis on store-level issues that drive daily performance gaps, and lead corrective actions with store teams to stay within the 2% daily threshold without breaching SLAs.",
+        "Enforce inbound and outbound SOP compliance across all four stores to keep inventory accurate and prevent stockouts, cancellations, and dispatch delays.",
+      ],
+      tags: ["Quick Commerce", "SLA Management", "Inventory Management", "Team Leadership"],
+    },
+    {
       title: "AI Business Consultant",
       company: "Techies Infotech",
       location: "Dubai, UAE",
-      period: "June 2026 - Present",
+      period: "June 2026 - September 2026",
       icon: Briefcase,
       highlights: [
         "Delivered consulting diagnostics for 8 eCommerce clients, identifying core growth constraints and building prioritised action roadmaps across UX, marketing, operations, and AI-led technology workstreams.",
@@ -67,7 +81,7 @@ export function ExperienceSection() {
   ]
 
   return (
-    <section ref={ref} id="experience" className="py-32 relative">
+    <section ref={ref} id="experience" className="py-16 md:py-32 relative">
       {/* Background accent */}
       <div className="absolute left-0 top-0 w-px h-full bg-gradient-to-b from-transparent via-gold/30 to-transparent" />
       

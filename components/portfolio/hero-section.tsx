@@ -74,9 +74,9 @@ export function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-gold font-medium tracking-[0.3em] uppercase text-sm mb-4"
+              className="text-gold font-medium tracking-[0.12em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-4"
             >
-              AI Business Consultant & Data Professional
+              Quick Commerce Operations | Data-Driven Execution
             </motion.p>
 
             <motion.h1
@@ -96,7 +96,7 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="text-muted-foreground text-base md:text-xl max-w-xl mb-8 leading-relaxed font-sans mx-auto lg:mx-0"
             >
-              Where AI meets strategy — using SQL, Power BI, and Market Research to bring so-called unrealistic ideas to life that move revenue.
+              Running quick commerce stores on the ground, with the data skills to find what&apos;s slowing them down.
             </motion.p>
 
             {/* Contact links */}

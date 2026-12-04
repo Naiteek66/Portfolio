@@ -13,7 +13,6 @@ export function EducationSection() {
       institution: "Middlesex University, Dubai",
       period: "2025 - 2026",
       icon: GraduationCap,
-      current: true,
     },
     {
       degree: "B.Tech in Information and Communication Technology",
@@ -21,7 +20,6 @@ export function EducationSection() {
       period: "2019 - 2023",
       grade: "CPI: 7.31",
       icon: BookOpen,
-      current: false,
     },
   ]
 
@@ -92,13 +90,6 @@ export function EducationSection() {
                   whileHover={{ scale: 1.02, x: 10 }}
                   className="group relative p-4 lg:p-6 bg-card border border-border hover:border-gold/50 transition-all duration-500"
                 >
-                  {/* Current badge */}
-                  {edu.current && (
-                    <div className="absolute top-3 right-3 lg:top-4 lg:right-4 px-2 lg:px-3 py-1 bg-gold text-primary-foreground text-xs font-medium font-sans">
-                      Current
-                    </div>
-                  )}
-
                   <div className="flex items-start gap-3 lg:gap-4">
                     <div className="p-2 lg:p-3 bg-gold/10 text-gold group-hover:bg-gold group-hover:text-primary-foreground transition-all duration-300 shrink-0">
                       <edu.icon className="w-4 h-4 lg:w-5 lg:h-5" />
